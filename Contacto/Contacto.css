@@ -1,0 +1,85 @@
+/* ===== PALETA: cambia aquí los colores de toda la web ===== */
+:root {
+    --fondo: #15101b;      /* negro con un toque de ciruela */
+    --panel: #201826;      /* fondo de las secciones */
+    --panel-2: #2a1f33;    /* fondo de tarjetas y elementos */
+    --borde: #3b2c47;
+    --texto: #ece6f2;
+    --suave: #b5a9c4;
+    --vino: #9c2a4a;
+    --rosa: #e0698a;
+    --lavanda: #b9a3e3;
+}
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#contacto {
+    width: 90%;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+}
+
+#contacto h2 {
+    color: var(--lavanda);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section {
+    background-color: var(--panel);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+}
+
+h2 {
+    color: var(--lavanda);
+}
+
+fieldset {
+    background-color: var(--panel-2);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+legend {
+    color: var(--rosa);
+}
+
+button {
+    background-color: var(--vino);
+    color: var(--texto);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--rosa);
+}
+header {
+    padding: 20px 30px;
+}
+
+.volver-inicio {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--vino);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.volver-inicio:hover {
+    background-color: var(--rosa);
+}

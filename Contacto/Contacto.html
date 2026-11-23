@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto Michel</title>
+    <link rel="stylesheet" href="Contacto.css">
+</head>
+<body>
+<header>
+      <a class="volver-inicio" href="../index.html"> 
+        🏠 Inicio
+      </a>
+</header>
+    <!-- === FORMULARIO DE CONTACTO === -->
+<section id="contacto" align="center">
+    <h2>📱 Contacto</h2>
+
+    <form action="destino" method="get">
+        <fieldset>
+            <legend><b>Tus datos</b></legend>
+
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" required>
+            </p>
+            <p>
+                <label for="movil">Teléfono:</label>
+                <input id="movil" name="telefono" type="tel" placeholder="+34 600 000 000" required>
+            <p>
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+            </p>
+            <p>
+                <label for="fecha">Fecha de consulta: </label>
+                <input id="fecha" name="fecha" type="date" min="2026-11-14" max="2026-12-31" required>
+            </p>
+            <p>
+            <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+            <label for="terminos">Acepto los <u>términos y condiciones</u></label>
+            </p>
+            <p>
+            <button type="submit">Continuar</button>
+            <button type="reset">Borrar datos</button>
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>

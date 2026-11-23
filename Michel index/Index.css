@@ -1,0 +1,78 @@
+/* paleta de colores web */
+:root {
+    --fondo: #15101b;      /* negro con un toque de ciruela */
+    --panel: #201826;      /* fondo de las secciones */
+    --panel-2: #2a1f33;    /* fondo de tarjetas y elementos */
+    --borde: #3b2c47;
+    --texto: #ece6f2;
+    --suave: #b5a9c4;
+    --vino: #9c2a4a;
+    --rosa: #e0698a;
+    --lavanda: #b9a3e3;
+}
+body {
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ===== CABECERA ===== */
+header {
+    background:
+        radial-gradient(circle at 20% 0%, #5a1630 0%, transparent 60%),
+        linear-gradient(#2a0f1e, var(--fondo));
+    padding: 3.5rem 1.5rem 2rem;
+    text-align: center;
+    border-bottom: 1px solid var(--borde);
+}
+
+h1 {
+    font-family: Cinzel, Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    letter-spacing: .08em;
+    margin: 0 0 .25rem;
+    text-shadow: 0 0 24px rgba(224, 105, 138, .45);
+}
+nav a{
+     color: hsl(245, 43%, 73%);
+    text-decoration: blink;
+    margin: 0 10px;
+    font-weight: bold;
+}
+section{
+    background-color: var(--panel);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px solid hsl(243, 42%, 83%);
+}
+#seccion-índice{
+ background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    margin: 1.5rem 0;
+    padding: 1.75rem;
+    
+}
+#dasha-rush{
+    background-color: rgb(51, 48, 48) !important; 
+
+}
+@font-face {
+        font-family: 'Sanguine Frost';
+        src: url('SanguineFrost.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+         
+    }
+    #portada{
+        font-family: sans-serif;
+    }
+    .caja {
+        width: 300px;
+        padding: 20px;
+        border: 5px solid rgb(28, 29, 26);
+        margin: 10px;
+    }
+    

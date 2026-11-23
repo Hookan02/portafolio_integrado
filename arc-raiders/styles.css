@@ -1,0 +1,364 @@
+/* ==========================================================
+   ARC Raiders: misiones por mapa
+   Hoja de estilos (styles.css)
+
+   Índice:
+   1. Variables de color (tema claro y oscuro)
+   2. Estilos base
+   3. Utilidades
+   4. Cabecera
+   5. Navegación de mapas
+   6. Progreso y filtros
+   7. Lista de misiones (tarjetas)
+   8. Pasos de cada misión
+   9. Etiquetas
+   10. Pie de página
+   ========================================================== */
+
+
+/* ---------- 1. Variables de color ---------- */
+
+/* Tema claro (por defecto) */
+:root {
+  --bg: #15101b;
+  --card: #201826;
+  --ink: #ece6f2;
+  --mute: #b5a9c4;
+  --line: #3b2c47;
+  --acc: #e0698a;
+  --accbg: #2a1f33;
+  --ok: #b9a3e3;
+  color-scheme: dark;
+}
+
+/* ---------- 2. Estilos base ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  /* max() respeta las zonas seguras de los móviles con notch */
+  padding: max(20px, env(safe-area-inset-top))
+           16px
+           max(48px, env(safe-area-inset-bottom));
+  color: var(--ink);
+  font: 400 17px/1.45 "Barlow Semi Condensed", system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 8px 0 2px;
+  font-size: 24px;
+}
+
+h3 {
+  margin: 0;
+}
+
+
+/* ---------- 3. Utilidades ---------- */
+
+/* Oculta un elemento a la vista pero lo deja disponible
+   para los lectores de pantalla */
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+
+/* ---------- 4. Cabecera ---------- */
+
+.sub {
+  margin: 0 0 12px;
+  color: var(--mute);
+}
+
+
+/* ---------- 5. Navegación de mapas ---------- */
+
+/* La barra se queda fija arriba al hacer scroll */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 4px 0 12px;
+  background: var(--bg);
+}
+
+nav ul {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;   /* scroll horizontal si no caben los botones */
+}
+
+nav button {
+  flex: none;
+  min-height: 44px;   /* tamaño cómodo para tocar con el dedo */
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  font: 600 16px inherit;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Mapa seleccionado */
+nav button[aria-current="true"] {
+  border-color: var(--acc);
+  background: var(--acc);
+  color: #15101b;
+}
+
+/* Contador "hechas/total" debajo del nombre del mapa */
+nav small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+
+/* ---------- 6. Progreso y filtros ---------- */
+
+#resumen {
+  margin: 0 0 6px;
+  color: var(--mute);
+}
+
+progress {
+  display: block;
+  width: 100%;
+  height: 8px;
+  margin-bottom: 10px;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  appearance: none;
+  background: var(--line);
+}
+
+/* La barra de progreso necesita un estilo por navegador */
+progress::-webkit-progress-bar   { background: var(--line); }
+progress::-webkit-progress-value { background: var(--ok); }
+progress::-moz-progress-bar      { background: var(--ok); }
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  color: var(--mute);
+}
+
+.tools label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  cursor: pointer;
+}
+
+.tools button {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--mute);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+/* ---------- 7. Lista de misiones (tarjetas) ---------- */
+
+/* Quita las viñetas de las listas */
+.lista,
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Tarjeta de una misión */
+.q {
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+/* Estado: misión completada */
+.q.done {
+  opacity: 0.5;
+}
+
+.q.done .t {
+  text-decoration: line-through;
+}
+
+/* Estado: misión bloqueada (faltan requisitos) */
+.q.lock {
+  opacity: 0.8;
+  border-style: dashed;
+}
+
+/* Cabecera de la tarjeta: casilla + título + comerciante */
+.qh {
+  position: relative;
+  display: flex;
+  gap: 12px;
+}
+
+.qh input {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin: 2px 0 0;
+  accent-color: var(--ok);
+}
+
+.t {
+  font-size: 19px;
+}
+
+.t label {
+  cursor: pointer;
+}
+
+/* Hace que toda la cabecera sea clicable, no solo el texto */
+.t label::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* Nombre del comerciante */
+.who {
+  margin: 0;
+  color: var(--acc);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Textos bajo el título (alineados con el título, no con la casilla) */
+.what {
+  margin: 6px 0 0 38px;
+}
+
+.req {
+  margin: 4px 0 0 38px;
+  color: var(--mute);
+  font-size: 14px;
+}
+
+.tags {
+  margin: 4px 0 0 38px;
+}
+
+/* Mensaje cuando no hay misiones que mostrar */
+.empty {
+  padding: 24px 0;
+  color: var(--mute);
+  text-align: center;
+}
+
+
+/* ---------- 8. Pasos de cada misión ---------- */
+
+.steps {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0 0 38px;
+}
+
+.st {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 32px;
+  padding: 2px 0;
+}
+
+.st input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--ok);
+}
+
+.st label {
+  cursor: pointer;
+}
+
+/* Paso que se hace en otro mapa: más tenue */
+.st.off {
+  opacity: 0.6;
+}
+
+/* Paso completado: texto tachado */
+.st.dn label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+
+/* ---------- 9. Etiquetas ---------- */
+
+.tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: var(--accbg);
+  font-size: 13px;
+}
+
+
+/* ---------- 10. Pie de página ---------- */
+
+footer {
+  margin-top: 20px;
+  color: var(--mute);
+  font-size: 14px;
+}
+
+/* Enlace de regreso al portafolio */
+.volver-inicio {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--acc);
+  text-decoration: none;
+  font-weight: 600;
+}
+.volver-inicio:hover, .volver-inicio:focus-visible {
+  border-color: var(--acc);
+  color: var(--ink);
+}

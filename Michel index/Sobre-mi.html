@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css"> 
+    <title>Entradas y galería | Michel's Club</title>
+</head>
+<body>
+
+<!-- ==== MENÚ =====-->
+<header id="inicio">
+    <nav align="center">
+        <a href="Index.html">🏠 Inicio</a> |
+        <a href="Index.html#artistas">🎧 Artistas</a> |
+        <a href="Index.html#historia">📜 Historia</a> |
+        <a href="#entradas">🎟️ Entradas</a> |
+        <a href="#galeria">🖼️ Galería</a> |
+        <a href="#musica">🎵 Música</a>
+    </nav>
+    <hr>
+    <div align="center">
+        <h1>🎟️ Michel's Club</h1>
+        <p>Reserva tu entrada, mira la galería y escucha una muestra de nuestras sesiones.</p>
+        <p>
+            <a href="#entradas"><button type="button">Reservar entrada</button></a>
+            <a href="#galeria"><button type="button">Ver galería</button></a>
+            <a href="#musica"><button type="button">Escuchar música</button></a>
+        </p>
+    </div>
+</header>
+<hr>
+
+<main>
+
+<!-- === FORMULARIO DE ENTRADAS === -->
+<section id="entradas" align="center">
+    <h2>🎟️ Compra tus entradas</h2>
+
+    <form action="destino" method="get">
+        <fieldset>
+            <legend><b>Tus datos</b></legend>
+
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" required>
+            </p>
+            <p>
+                <label for="movil">Teléfono:</label>
+                <input id="movil" name="telefono" type="tel" placeholder="+34 600 000 000" required>
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><b>Tu reserva</b></legend>
+
+            <p>
+                <label for="fecha">Fecha:</label>
+                <input id="fecha" name="fecha" type="date" min="2026-10-14" max="2026-12-31" required>
+            </p>
+            <p>
+                <label for="cantidad">Número de entradas:</label>
+                <select id="cantidad" name="cantidad">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </p>
+        </fieldset>
+        <br>
+        <p>
+            <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+            <label for="terminos">Acepto los <u>términos y condiciones</u></label>
+        </p>
+        <p>
+            <button type="submit">Continuar</button>
+            <button type="reset">Borrar datos</button>
+        </p>
+    </form>
+    <p align="right"><a href="#inicio">⬆️ Volver arriba</a></p>
+</section>
+<hr>
+
+<!-- ========== GALERÍA ========== -->
+<section id="galeria" align="center">
+    <h2>🖼️ Galería</h2>
+
+    <figure>
+        <img src="Imagenes/Nina Kraviz.jpg" alt="Nina Kraviz" width="30%">
+        <img src="Imagenes/ab6761610000e5ebb657b9854c1fa00cd35e8dcd.jfif" alt="Zapravka" width="30%">
+        <img src="Imagenes/Vladimir" alt="Vladimir Dubyshkin" width="30%">
+        <img src="Imagenes/avatars-3L2yWtWbRyReR7uo-lXSMmw-t240x240.jpg" alt="Dasha Rush" width="30%">
+        <figcaption><i>Algunos de los artistas de la escena techno actual</i></figcaption>
+    </figure>
+
+    <figure>
+        <img src="Video/_wEV6t.gif" alt="Ejemplo de animación GIF" width="400">
+        <figcaption><i>Así se vive una noche en la pista</i></figcaption>
+    </figure>
+    <p align="right"><a href="#inicio">⬆️ Volver arriba</a></p>
+</section>
+<hr>
+
+<!-- ========== MÚSICA ========== -->
+<section id="musica" align="center">
+    <h2>🎵 Música</h2>
+
+    <p><b>Prueba 1</b></p>
+    <audio controls src="Audio/53.8s Recording (Jan 31 @ 1_01 PM).mp3">Tu navegador no admite audio.</audio>
+
+    <p><b>Prueba 2</b></p>
+    <audio controls src="Audio/68.2s Recording (Jan 31 @ 12_47 PM).mp3">Tu navegador no admite audio.</audio>
+
+    <p><b>Innerbloom - RÜFÜS DU SOL</b></p>
+    <audio controls loop>
+        <source src="Audio/RÜFÜS DU SOL ●● Innerbloom (Official Video).mp3" type="audio/mpeg">
+        Tu navegador no admite audio.
+    </audio>
+    <p align="right"><a href="#inicio">⬆️ Volver arriba</a></p>
+</section>
+<hr>
+
+</main>
+
+<footer align="center">
+    <p>
+        <a href="Index.html">⬅️ Volver a la página principal</a> |
+        <a href="#inicio">⬆️ Volver arriba</a>
+    </p>
+    <address>Michel's Club · Calle Arc del Chalet, 5 · Plaza Elíptica, Ciudad de las Artes · 28888 Madrid</address>
+</footer>
+
+</body>
+</html>

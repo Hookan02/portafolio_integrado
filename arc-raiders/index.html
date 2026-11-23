@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- Codificación y adaptación a pantallas móviles -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- Información para buscadores -->
+  <title>ARC Raiders: las 137 misiones por mapa</title>
+  <meta name="description" content="Guía interactiva con las 137 misiones de ARC Raiders organizadas por mapa, con pasos por lugar y requisitos.">
+
+  <!-- Tipografía de Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap">
+
+  <!-- Hoja de estilos propia (debe estar en la misma carpeta) -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!--  js "defer"  -->
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== CABECERA: título y explicación ===== -->
+  <header>
+    <a class="volver-inicio" href="../index.html"> 🏠 Inicio</a>
+    <h1>Misiones por mapa</h1>
+    <p class="sub">
+      137 misiones. Elige un mapa, marca cada paso que hagas y la misión
+      se completa sola cuando terminas todos.
+    </p>
+  </header>
+
+  <!-- ===== NAVEGACIÓN:  ===== -->
+  <nav aria-label="Mapas">
+    <ul id="tabs"></ul>
+  </nav>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main>
+    <section aria-labelledby="mapa-titulo">
+
+      <!-- Nombre del mapa seleccionado -->
+      <h2 id="mapa-titulo">Dam</h2>
+
+      <!-- Resumen y barra de progreso del mapa -->
+      <p id="resumen" aria-live="polite"></p>
+      <progress id="progreso" max="1" value="0" aria-label="Progreso del mapa"></progress>
+
+      <!-- Filtros de la lista -->
+      <fieldset class="tools">
+        <legend class="sr">Filtros de la lista</legend>
+        <label>
+          <input type="checkbox" id="av" checked>
+          Solo las que puedo hacer ya
+        </label>
+        <label>
+          <input type="checkbox" id="hide" checked>
+          Ocultar las hechas
+        </label>
+        <button type="button" id="reset">Borrar marcas de este mapa</button>
+      </fieldset>
+
+      <!-- Lista de misiones: el JavaScript crea un <li> por cada una -->
+      <ul id="list" class="lista"></ul>
+
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA: créditos ===== -->
+  <footer>
+    <p>
+      <small>
+        Nombres en inglés, como aparecen en el juego. Datos de
+        <a href="https://raiderbuddy.com/quests">RaiderBuddy</a> y de la
+        <a href="https://arcraiders.wiki/wiki/Quests">wiki de ARC Raiders</a>;
+        el juego se actualiza y puede haber misiones nuevas.
+        El progreso se guarda en este navegador. Proyecto no oficial.
+      </small>
+    </p>
+  </footer>
+
+  <!-- Aviso si el navegador tiene JavaScript desactivado -->
+  <noscript>
+    <p>Esta página necesita JavaScript para mostrar las misiones.</p>
+  </noscript>
+
+</body>
+
+</html>
