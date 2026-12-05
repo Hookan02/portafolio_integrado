@@ -5,15 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Michael Chavez | Portafolio web</title>
   <meta name="description" content="Portafolio de Michael Chavez, estudiante de desarrollo web. Conoce mis habilidades y proyectos de HTML y CSS.">
-  <link rel="icon" href="Imagenes/Favicon/favicon-16x16.png">
+  <meta name="theme-color" content="#15101b">
+  <link rel="icon" type="image/svg+xml" href="Imagenes/Favicon/logo.svg">
   <link rel="stylesheet" href="Portafolio_Michel.css">
 </head>
 <body>
   <!-- 1. CABECERA -->
   <header>
-    <h1>Michael Chavez</h1>
-    <p>Estudiante de Desarrollo de Aplicaciones Web</p>
-    <nav>
+    <div class="logo" tabindex="0" role="img" aria-label="Logo de Michael Chavez">
+      <span class="logo-mc" aria-hidden="true">MC</span>
+      <span class="logo-nombre" aria-hidden="true">Michael Chavez</span>
+    </div>
+    <h1 class="solo-lectores">Michael Chavez</h1>
+    <p class="rol">Estudiante de Desarrollo de Aplicaciones Multiplataforma</p>
+    <p class="lema">Transformo ideas en páginas web, un proyecto a la vez.</p>
+    <div class="botones">
+      <a class="btn btn-principal" href="#proyectos">Ver proyectos</a>
+      <a class="btn btn-secundario" href="#contacto">Contactar</a>
+    </div>
+    <nav aria-label="Navegación principal">
       <a href="#sobre-mi">👋 Sobre mí</a>
       <a href="#habilidades">💡 Habilidades</a>
       <a href="#proyectos">📁 Proyectos</a>
@@ -24,53 +34,106 @@
   <main>
     <!-- 2. PRESENTACIÓN -->
     <section id="sobre-mi">
-      <h2> Sobre mí</h2>
-      <img src="Imagenes/WhatsApp Image 2026-11-18 at 10.19.33.jpeg" alt="Ilustración de un ordenador con una página web" 
+      <h2>Sobre mí</h2>
+      <img src="Imagenes/WhatsApp Image 2026-11-18 at 10.19.33.jpeg"
           alt="Foto de Michael"
           class="foto-Michael">
-      <p>¡Hola! Soy Michael, estudiante de Desarrollo de Aplicaciones Web (DAW), apasionado por la tecnología y con muchas ganas de seguir aprendiendo.
-        Me gusta crear páginas web, experimentar con nuevos diseños y transformar mis ideas en proyectos reales. Actualmente estoy mejorando mis conocimientos en HTML, CSS y JavaScript, 
+      <p>¡Hola! Soy Michael, estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM), apasionado por la tecnología y con muchas ganas de seguir aprendiendo.
+        Me gusta crear páginas web, experimentar con nuevos diseños y transformar mis ideas en proyectos reales. Actualmente estoy mejorando mis conocimientos en HTML, CSS y JavaScript,
         buscando aprender algo nuevo con cada proyecto.
         Mi objetivo es seguir creciendo como desarrollador, afrontar nuevos retos y crear aplicaciones que sean tanto útiles como atractivas.</p>
+      <ul class="datos">
+        <li><strong>2</strong> proyectos</li>
+        <li><strong>3</strong> tecnologías</li>
+        <li><strong>DAM</strong> en curso</li>
+      </ul>
     </section>
 
     <!-- 3. HABILIDADES -->
     <section id="habilidades">
-      <h2> Mis habilidades</h2>
-      <ul>
-        <li>HTML: crear la estructura de una web.</li>
-        <li>CSS: cambiar colores, tamaños y espacios.</li>
-        <li>SEO: escribir títulos y descripciones claras.</li>
+      <h2>Mis habilidades</h2>
+      <ul class="habilidades">
+        <li>
+          <div class="skill-top"><span>HTML</span><small>Crear la estructura de una web</small></div>
+          <div class="barra" role="img" aria-label="Nivel de HTML: 80%"><span style="width: 80%"></span></div>
+        </li>
+        <li>
+          <div class="skill-top"><span>CSS</span><small>Colores, tamaños, espacios y diseño</small></div>
+          <div class="barra" role="img" aria-label="Nivel de CSS: 70%"><span style="width: 70%"></span></div>
+        </li>
+        <li>
+          <div class="skill-top"><span>SEO</span><small>Títulos y descripciones claras</small></div>
+          <div class="barra" role="img" aria-label="Nivel de SEO: 50%"><span style="width: 50%"></span></div>
+        </li>
+        <li>
+          <div class="skill-top"><span>JavaScript</span><small>Aprendiendo ahora</small></div>
+          <div class="barra" role="img" aria-label="Nivel de JavaScript: 30%"><span style="width: 30%"></span></div>
+        </li>
       </ul>
+      <h3 class="subtitulo">Herramientas</h3>
+      <div class="etiquetas">
+        <span>VS Code</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>Kiro</span>
+      </div>
     </section>
 
     <!-- 4. PROYECTOS -->
     <section id="proyectos">
-      <h2>  Mis proyectos</h2>
+      <h2>Mis proyectos</h2>
       <article>
+        <span class="icono" aria-hidden="true">🎮</span>
         <h3>ARC Raiders Misiones</h3>
-        <p>Una guia sencilla para jugadores de ARC Raiders.</p>
-        <a href="arc-raiders/index.html">Misiones para ARC Raiders</a>
+        <p>Una guía sencilla para jugadores de ARC Raiders.</p>
+        <div class="etiquetas"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a href="arc-raiders/index.html">Misiones para ARC Raiders →</a>
       </article>
       <article>
+        <span class="icono" aria-hidden="true">🎧</span>
         <h3>Mi primera página aplicando CSS</h3>
         <p>Un ejercicio en el que aprendí a aplicar colores y bordes. Igualmente aplican a otros elementos, como los enlaces y los botones.</p>
-        <a href="Michel index/Index.html">Cambios Musicales </a>
+        <div class="etiquetas"><span>HTML</span><span>CSS</span></div>
+        <a href="Michel index/Index.html">Cambios Musicales →</a>
       </article>
     </section>
 
-    <!-- 5. CONTACTO -->
+    <!-- 5. CAMINO DE APRENDIZAJE -->
+    <section id="camino">
+      <h2>Mi camino</h2>
+      <ol class="linea">
+        <li><strong>Primeros pasos</strong><p>Aprendí la estructura de una web con HTML.</p></li>
+        <li><strong>Dándole estilo</strong><p>Colores, bordes y diseño con CSS.</p></li>
+        <li><strong>Proyectos propios</strong><p>Mi primera página musical y la guía de ARC Raiders.</p></li>
+        <li><strong>Lo que viene</strong><p>Más JavaScript y aplicaciones completas.</p></li>
+      </ol>
+    </section>
+
+    <!-- 6. CONTACTO -->
     <section id="contacto">
-      <h2> Contacto</h2>
-      <p>¿Quieres escribirme? Escribeme tus datos y te responderé lo antes posible.</p>
-      <a href="Contacto/Contacto.html">📱 Contactame </a>
-      <a href="mailto:maichef1999@gmail.com">Si prefieres, envía un correo</a>
+      <h2>Contacto</h2>
+      <p>¿Quieres escribirme? Escríbeme tus datos y te responderé lo antes posible.</p>
+      <div class="botones">
+        <a class="btn btn-principal" href="Contacto/Contacto.html">📱 Contáctame</a>
+        <a class="btn btn-secundario" href="mailto:maichef1999@gmail.com">✉️ Envíame un correo</a>
+      </div>
     </section>
   </main>
 
-  <!-- 6. PIE DE PÁGINA -->
+  <!-- 7. PIE DE PÁGINA -->
   <footer>
     <p>© 2026 Michael Chavez Bohorquez - portafolio web</p>
   </footer>
+
+  <!-- Botón flotante: aparece al bajar la página -->
+  <a href="#" class="subir" id="subir" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+  <script>
+    const subir = document.getElementById('subir');
+    window.addEventListener('scroll', () => {
+      subir.classList.toggle('visible', window.scrollY > 300);
+    }, { passive: true });
+  </script>
 </body>
 </html>
